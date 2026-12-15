@@ -54,7 +54,7 @@ As the service specification changes, it will become necessary to update your li
 Once you've done this, you can now run:
 
 ```bash
-npx dev-tool customization apply
+npx dev-tool customization apply-v2 -s ./generated -c ./src
 ```
 
 This command will:
